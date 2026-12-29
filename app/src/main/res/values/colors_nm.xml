@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nm_primary">#D6B26E</color>
+    <color name="nm_primary_strong">#E8CE95</color>
+    <color name="nm_primary_pressed">#B08A45</color>
+    <color name="nm_primary_soft">#22D6B26E</color>
+    <color name="nm_primary_ink">#000000</color>
+
+    <color name="nm_bg">#000000</color>
+    <color name="nm_surface">#08090C</color>
+    <color name="nm_surface_elevated">#111318</color>
+    <color name="nm_surface_subtle">#15171F</color>
+    <color name="nm_border">#1FFFFFFF</color>
+    <color name="nm_border_strong">#2EFFFFFF</color>
+
+    <color name="nm_text_primary">#F6F4EF</color>
+    <color name="nm_text_secondary">#A6A39B</color>
+    <color name="nm_text_muted">#706D67</color>
+
+    <color name="nm_success">#34B87E</color>
+    <color name="nm_success_bg">#1F34B87E</color>
+    <color name="nm_success_border">#4734B87E</color>
+    <color name="nm_error">#E36464</color>
+    <color name="nm_error_bg">#1FE36464</color>
+    <color name="nm_error_border">#47E36464</color>
+    <color name="nm_warning">#E2A748</color>
+    <color name="nm_warning_bg">#1FE2A748</color>
+    <color name="nm_warning_border">#47E2A748</color>
+    <color name="nm_info">#D6B26E</color>
+    <color name="nm_info_bg">#22D6B26E</color>
+    <color name="nm_info_border">#47D6B26E</color>
+    <color name="nm_backdrop">#DD000000</color>
+</resources>
